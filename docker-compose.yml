@@ -1,0 +1,191 @@
+# 图纸参数提取与MSOP自动生成系统 - Docker Compose配置
+# 版本: 1.0.0
+
+version: '3.8'
+
+services:
+  # ==================== 主应用服务 ====================
+  msop:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: msop:latest
+    container_name: msop-app
+    restart: unless-stopped
+    
+    ports:
+      - "5000:5000"
+    
+    volumes:
+      # 数据持久化
+      - ./uploads:/app/uploads
+      - ./outputs:/app/outputs
+      - ./logs:/app/logs
+      - ./data:/app/data
+      # 配置文件（只读）
+      - ./config:/app/config:ro
+    
+    environment:
+      - FLASK_ENV=production
+      - FLASK_APP=app.py
+      - PYTHONPATH=/app
+      - PYTHONUNBUFFERED=1
+      - LOG_LEVEL=INFO
+      # Tesseract配置
+      - TESSDATA_PREFIX=/usr/share/tesseract-ocr/4.00/tessdata
+    
+    networks:
+      - msop-network
+    
+    healthcheck:
+      test: ["CMD", "python", "-c", "
+import sys
+try:
+    import requests
+    response = requests.get('http://localhost:5000/health', timeout=5)
+    if response.status_code == 200:
+        sys.exit(0)
+    else:
+        sys.exit(1)
+except:
+    sys.exit(1)
+"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    
+    # 资源限制
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 4G
+        reservations:
+          cpus: '0.5'
+          memory: 1G
+
+  # ==================== Nginx反向代理 ====================
+  nginx:
+    image: nginx:alpine
+    container_name: msop-nginx
+    restart: unless-stopped
+    
+    ports:
+      - "80:80"
+      - "443:443"
+    
+    volumes:
+      # Nginx配置
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+      # SSL证书
+      - ./nginx/ssl:/etc/nginx/ssl:ro
+      # 静态文件
+      - ./static:/var/www/static:ro
+      # 上传和输出文件
+      - ./uploads:/var/www/uploads:ro
+      - ./outputs:/var/www/outputs:ro
+    
+    depends_on:
+      msop:
+        condition: service_healthy
+    
+    networks:
+      - msop-network
+    
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # ==================== Redis缓存（可选）====================
+  redis:
+    image: redis:7-alpine
+    container_name: msop-redis
+    restart: unless-stopped
+    
+    volumes:
+      - redis-data:/data
+      - ./redis/redis.conf:/usr/local/etc/redis/redis.conf:ro
+    
+    command: redis-server /usr/local/etc/redis/redis.conf
+    
+    networks:
+      - msop-network
+    
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+
+  # ==================== 监控服务（可选）====================
+  
+  # Prometheus监控
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: msop-prometheus
+    restart: unless-stopped
+    
+    ports:
+      - "9090:9090"
+    
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--web.console.libraries=/usr/share/prometheus/console_libraries'
+      - '--web.console.templates=/usr/share/prometheus/consoles'
+      - '--storage.tsdb.retention.time=200h'
+      - '--web.enable-lifecycle'
+    
+    networks:
+      - msop-network
+
+  # Grafana可视化
+  grafana:
+    image: grafana/grafana:latest
+    container_name: msop-grafana
+    restart: unless-stopped
+    
+    ports:
+      - "3000:3000"
+    
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./monitoring/grafana/dashboards:/etc/grafana/provisioning/dashboards:ro
+      - ./monitoring/grafana/datasources:/etc/grafana/provisioning/datasources:ro
+    
+    environment:
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+      - GF_USERS_ALLOW_SIGN_UP=false
+    
+    networks:
+      - msop-network
+    
+    depends_on:
+      - prometheus
+
+# ==================== 网络和卷配置 ====================
+networks:
+  msop-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16
+
+volumes:
+  redis-data:
+    driver: local
+  
+  prometheus-data:
+    driver: local
+  
+  grafana-data:
+    driver: local

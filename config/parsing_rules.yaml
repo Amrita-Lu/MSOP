@@ -1,0 +1,462 @@
+version: "1.0"
+description: "图纸参数解析规则配置 - 支持尺寸、公差、材料、表面粗糙度等工程参数提取"
+
+rules:
+  # ==================== 尺寸参数 ====================
+  - name: diameter
+    parser_type: regex
+    parameter_type: diameter
+    pattern: "[ΦφØø](\\d+\\.?\\d*)"
+    description: "提取直径尺寸（支持Φ、φ、Ø、ø符号）"
+    enabled: true
+    priority: 10
+    group_names:
+      - value
+    value_transform: "float"
+    context_keywords:
+      - "直径"
+      - "diameter"
+      - "Φ"
+
+  - name: length
+    parser_type: regex
+    parameter_type: length
+    pattern: "(\\d+\\.?\\d*)\\s*[Mm][Mm]"
+    description: "提取长度/距离（以mm为单位）"
+    enabled: true
+    priority: 15
+    group_names:
+      - value
+    value_transform: "float"
+    context_keywords:
+      - "长度"
+      - "距离"
+      - "length"
+      - "mm"
+
+  - name: angle
+    parser_type: regex
+    parameter_type: angle
+    pattern: "(\\d+\\.?\\d*)\\s*[°˚]"
+    description: "提取角度值"
+    enabled: true
+    priority: 20
+    group_names:
+      - value
+    value_transform: "float"
+    context_keywords:
+      - "角度"
+      - "angle"
+      - "°"
+
+  - name: depth
+    parser_type: regex
+    parameter_type: depth
+    pattern: "(?:深度|depth|深)\\s*[：:]?\\s*(\\d+\\.?\\d*)"
+    description: "提取深度尺寸"
+    enabled: true
+    priority: 25
+    group_names:
+      - value
+    value_transform: "float"
+    context_keywords:
+      - "深度"
+      - "depth"
+
+  - name: radius
+    parser_type: regex
+    parameter_type: dimension
+    pattern: "[Rr](\\d+\\.?\\d*)"
+    description: "提取半径尺寸"
+    enabled: true
+    priority: 30
+    group_names:
+      - value
+    value_transform: "float"
+    context_keywords:
+      - "半径"
+      - "radius"
+      - "R"
+
+  # ==================== 公差参数 ====================
+  - name: tolerance_plus_minus
+    parser_type: regex
+    parameter_type: tolerance
+    pattern: "([+-]\\d+\\.?\\d*)\\s*[/／]\\s*([+-]\\d+\\.?\\d*)"
+    description: "提取正负公差（如+0.05/-0.02）"
+    enabled: true
+    priority: 40
+    group_names:
+      - upper
+      - lower
+    context_keywords:
+      - "公差"
+      - "tolerance"
+      - "±"
+
+  - name: tolerance_symmetric
+    parser_type: regex
+    parameter_type: tolerance
+    pattern: "[±+-]\\s*(\\d+\\.?\\d*)"
+    description: "提取对称公差"
+    enabled: true
+    priority: 45
+    group_names:
+      - value
+    value_transform: "float"
+    context_keywords:
+      - "公差"
+      - "tolerance"
+
+  - name: tolerance_grade
+    parser_type: regex
+    parameter_type: tolerance
+    pattern: "[Hh](\\d+)|[Gg](\\d+)|[Ff](\\d+)|[Tt](\\d+)"
+    description: "提取公差等级（如H7、g6、IT8）"
+    enabled: true
+    priority: 50
+    group_names:
+      - H_grade
+      - G_grade
+      - F_grade
+      - IT_grade
+    context_keywords:
+      - "公差"
+      - "grade"
+      - "精度"
+      - "等级"
+
+  # ==================== 材料参数 ====================
+  - name: material_steel
+    parser_type: regex
+    parameter_type: material
+    pattern: "(?:材料|material|牌号|grade)[：:\\s]*(\\w+\\d+[\\w\\d]*)"
+    description: "提取钢材牌号（如45#、Q235、40Cr）"
+    enabled: true
+    priority: 60
+    group_names:
+      - material
+    context_keywords:
+      - "材料"
+      - "material"
+      - "钢"
+      - "steel"
+      - "牌号"
+
+  - name: material_aluminum
+    parser_type: regex
+    parameter_type: material
+    pattern: "([\\dA-Z]+-[HT]\\d+)"
+    description: "提取铝合金牌号（如6061-T6、7075-T651）"
+    enabled: true
+    priority: 65
+    group_names:
+      - material
+    context_keywords:
+      - "铝"
+      - "aluminum"
+      - "AL"
+      - "铝合金"
+
+  - name: material_stainless
+    parser_type: regex
+    parameter_type: material
+    pattern: "(0?\\dCr\\d+Ni\\d+)|(SUS\\d+)|(304|316|316L|321|430)"
+    description: "提取不锈钢材料牌号"
+    enabled: true
+    priority: 66
+    group_names:
+      - material1
+      - material2
+      - material3
+    context_keywords:
+      - "不锈钢"
+      - "stainless"
+      - "SUS"
+
+  # ==================== 表面粗糙度 ====================
+  - name: roughness_ra
+    parser_type: regex
+    parameter_type: roughness
+    pattern: "Ra?\\s*(\\d+\\.?\\d*)"
+    description: "提取Ra粗糙度值"
+    enabled: true
+    priority: 70
+    group_names:
+      - value
+    value_transform: "float"
+    context_keywords:
+      - "粗糙度"
+      - "roughness"
+      - "Ra"
+      - "表面"
+      - "光洁度"
+
+  - name: roughness_symbol
+    parser_type: regex
+    parameter_type: roughness
+    pattern: "[√∇]\\s*(\\d+\\.?\\d*)"
+    description: "提取粗糙度符号后的值"
+    enabled: true
+    priority: 75
+    group_names:
+      - value
+    value_transform: "float"
+    context_keywords:
+      - "粗糙度"
+      - "roughness"
+
+  - name: roughness_rz
+    parser_type: regex
+    parameter_type: roughness
+    pattern: "Rz\\s*(\\d+\\.?\\d*)"
+    description: "提取Rz粗糙度值"
+    enabled: true
+    priority: 76
+    group_names:
+      - value
+    value_transform: "float"
+    context_keywords:
+      - "粗糙度"
+      - "Rz"
+
+  # ==================== 螺纹参数 ====================
+  - name: thread_metric
+    parser_type: regex
+    parameter_type: thread
+    pattern: "[Mm](\\d+)[Xx]?(\\d+\\.?\\d*)"
+    description: "提取公制螺纹（如M8、M12x1.5）"
+    enabled: true
+    priority: 80
+    group_names:
+      - diameter
+      - pitch
+    context_keywords:
+      - "螺纹"
+      - "thread"
+      - "M"
+      - "螺距"
+
+  - name: thread_imperial
+    parser_type: regex
+    parameter_type: thread
+    pattern: "(\\d+/\\d+)-?(\\d+)?(?:UN[FCL]?)"
+    description: "提取英制统一螺纹（如1/4-20UNC）"
+    enabled: true
+    priority: 85
+    group_names:
+      - size
+      - tpi
+    context_keywords:
+      - "螺纹"
+      - "thread"
+      - "UNC"
+      - "UNF"
+
+  # ==================== 硬度参数 ====================
+  - name: hardness_hrc
+    parser_type: regex
+    parameter_type: hardness
+    pattern: "(\\d+)-?(\\d+)?\\s*[Hh][Rr][Cc]"
+    description: "提取HRC硬度值或范围"
+    enabled: true
+    priority: 90
+    group_names:
+      - min
+      - max
+    context_keywords:
+      - "硬度"
+      - "hardness"
+      - "HRC"
+      - "洛氏"
+
+  - name: hardness_hb
+    parser_type: regex
+    parameter_type: hardness
+    pattern: "(\\d+)-?(\\d+)?\\s*[Hh][Bb]"
+    description: "提取HB布氏硬度值或范围"
+    enabled: true
+    priority: 95
+    group_names:
+      - min
+      - max
+    context_keywords:
+      - "硬度"
+      - "hardness"
+      - "HB"
+      - "布氏"
+
+  - name: hardness_hv
+    parser_type: regex
+    parameter_type: hardness
+    pattern: "(\\d+)-?(\\d+)?\\s*[Hh][Vv]"
+    description: "提取HV维氏硬度值或范围"
+    enabled: true
+    priority: 96
+    group_names:
+      - min
+      - max
+    context_keywords:
+      - "硬度"
+      - "hardness"
+      - "HV"
+      - "维氏"
+
+  # ==================== 关键字匹配规则 ====================
+  - name: part_name
+    parser_type: keyword
+    parameter_type: other
+    pattern: "零件名称,件号,图号,Part Name,Part Number,Name"
+    description: "基于关键字提取零件名称"
+    enabled: true
+    priority: 100
+    context_keywords:
+      - "名称"
+      - "name"
+      - "编号"
+      - "number"
+
+  - name: part_number
+    parser_type: keyword
+    parameter_type: other
+    pattern: "零件号,物料号,料号,Part No,Item No,PN"
+    description: "基于关键字提取零件编号"
+    enabled: true
+    priority: 105
+    context_keywords:
+      - "编号"
+      - "number"
+      - "no"
+
+  - name: revision
+    parser_type: keyword
+    parameter_type: other
+    pattern: "版本,修订,Rev,Revision,Ver,Version"
+    description: "基于关键字提取版本/修订号"
+    enabled: true
+    priority: 110
+    context_keywords:
+      - "版本"
+      - "修订"
+      - "revision"
+
+  - name: date
+    parser_type: keyword
+    parameter_type: other
+    pattern: "日期,Date,编制日期,审核日期,批准日期"
+    description: "基于关键字提取日期信息"
+    enabled: true
+    priority: 115
+    context_keywords:
+      - "日期"
+      - "date"
+      - "时间"
+
+  - name: company
+    parser_type: keyword
+    parameter_type: other
+    pattern: "公司,单位,制造厂,Manufacturer,Company"
+    description: "基于关键字提取公司/制造商信息"
+    enabled: true
+    priority: 120
+    context_keywords:
+      - "公司"
+      - "单位"
+      - "制造"
+      - "company"
+
+  # ==================== 位置匹配规则示例 ====================
+  - name: title_block_part_name
+    parser_type: position
+    parameter_type: other
+    pattern: "(.+)"
+    description: "从标题栏特定位置提取零件名称（示例）"
+    enabled: false
+    priority: 200
+    position_range: [0, 100]
+    context_keywords:
+      - "标题栏"
+      - "title"
+
+  # ==================== 热处理参数 ====================
+  - name: heat_treatment
+    parser_type: regex
+    parameter_type: other
+    pattern: "(?:热处理|heat treatment)[：:\\s]*(\\w+)"
+    description: "提取热处理要求"
+    enabled: true
+    priority: 130
+    group_names:
+      - treatment
+    context_keywords:
+      - "热处理"
+      - "heat"
+      - "淬火"
+      - "回火"
+      - "退火"
+
+  # ==================== 表面处理参数 ====================
+  - name: surface_treatment
+    parser_type: regex
+    parameter_type: other
+    pattern: "(?:表面处理|surface treatment|镀层|coating)[：:\\s]*(\\w+)"
+    description: "提取表面处理要求"
+    enabled: true
+    priority: 135
+    group_names:
+      - treatment
+    context_keywords:
+      - "表面处理"
+      - "镀层"
+      - "氧化"
+      - "镀锌"
+      - "镀铬"
+
+  # ==================== 重量参数 ====================
+  - name: weight
+    parser_type: regex
+    parameter_type: other
+    pattern: "(?:重量|weight|质量|mass)[：:\\s]*(\\d+\\.?\\d*)\\s*(?:[Kk][Gg]|[Gg])?"
+    description: "提取零件重量"
+    enabled: true
+    priority: 140
+    group_names:
+      - value
+    value_transform: "float"
+    context_keywords:
+      - "重量"
+      - "weight"
+      - "质量"
+      - "mass"
+      - "kg"
+
+  # ==================== 比例参数 ====================
+  - name: scale
+    parser_type: regex
+    parameter_type: other
+    pattern: "(?:比例|scale)[：:\\s]*(\\d+):?(\\d*)"
+    description: "提取图纸比例"
+    enabled: true
+    priority: 145
+    group_names:
+      - numerator
+      - denominator
+    context_keywords:
+      - "比例"
+      - "scale"
+
+  # ==================== 数量参数 ====================
+  - name: quantity
+    parser_type: regex
+    parameter_type: other
+    pattern: "(?:数量|quantity|Qty)[：:\\s]*(\\d+)"
+    description: "提取零件数量"
+    enabled: true
+    priority: 150
+    group_names:
+      - value
+    value_transform: "int"
+    context_keywords:
+      - "数量"
+      - "quantity"
+      - "件数"

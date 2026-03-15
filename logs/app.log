@@ -1,0 +1,1070 @@
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpb8jcyn0h\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp81zivzkc\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp8m1oot47\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpxe4qpabz\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpvej342ef\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpcxbtyqfq\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmptob2eikb\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - ERROR - 二值化处理失败: 未知的二值化方法: invalid_method
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpjfmtbyhs\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp_6kopeep\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 检测到倾斜角度: -4.97度
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpu0lb2fv9\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - ERROR - 图像文件不存在: non_existent_image.png
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpb6bzchkc\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - ERROR - 不支持的图像格式: .gif
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 开始图像预处理流程
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpgzgjnv4q\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像尺寸调整: (100, 100) -> (100, 100)
+2026-03-15 21:20:57 - MSOP - INFO - 检测到倾斜角度: 0.00度
+2026-03-15 21:20:57 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmpgzgjnv4q\processed.png
+2026-03-15 21:20:57 - MSOP - INFO - 图像预处理流程完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp8d_bj2ga\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp8268rcwj\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像尺寸调整: (100, 100) -> (50, 50)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp5qwpt32q\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - ERROR - 未指定尺寸调整参数
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpvhas7lcw\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像尺寸调整: (100, 100) -> (50, 50)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpmd4uc7l8\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像尺寸调整: (100, 100) -> (50, 50)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmput544dbk\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 检测到倾斜角度: -16.70度
+2026-03-15 21:20:57 - MSOP - INFO - 图像旋转完成，角度: -16.70度
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpl9b8sgy1\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像旋转完成，角度: 45.00度
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpql8xcxcd\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpthgqxzz3\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmpthgqxzz3\output.png
+2026-03-15 21:20:57 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmpthgqxzz3\output.jpg
+2026-03-15 21:20:57 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmpthgqxzz3\output.bmp
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - ERROR - 没有可保存的图像
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpjaj6evvs\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmpjaj6evvs\output.png
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp1p99mxli\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp2bap74cp\gray_image.png, 尺寸: (100, 100)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - ERROR - 没有可处理的图像
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpfj5fzqpu\test.png, 尺寸: (200, 200, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmppt__hqfk\test.png, 尺寸: (200, 200, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像尺寸调整: (200, 200) -> (150, 150)
+2026-03-15 21:20:57 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmppt__hqfk\result.png
+2026-03-15 21:20:57 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp1hjiya5r\test.png, 尺寸: (200, 200, 3)
+2026-03-15 21:20:57 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp1hjiya5r\new_test.png, 尺寸: (50, 50, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp9p2c4h04\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpv_x5bp1g\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpiow0jo0b\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmppesr2_p_\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpio3r_j02\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp8ix2oq7t\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmps6w8go0z\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - ERROR - 二值化处理失败: 未知的二值化方法: invalid_method
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp2jilv_yn\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp9rsv1yx_\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 检测到倾斜角度: -4.97度
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpdtk4wz1p\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - ERROR - 图像文件不存在: non_existent_image.png
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpq1hh3njx\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - ERROR - 不支持的图像格式: .gif
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 开始图像预处理流程
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp00u1nhp3\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像尺寸调整: (100, 100) -> (100, 100)
+2026-03-15 21:21:24 - MSOP - INFO - 检测到倾斜角度: 4.07度
+2026-03-15 21:21:24 - MSOP - INFO - 图像旋转完成，角度: 4.07度
+2026-03-15 21:21:24 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmp00u1nhp3\processed.png
+2026-03-15 21:21:24 - MSOP - INFO - 图像预处理流程完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpinsv_hix\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpb2b6695k\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像尺寸调整: (100, 100) -> (50, 50)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpsxzubpap\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - ERROR - 未指定尺寸调整参数
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmps6q2oj1s\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像尺寸调整: (100, 100) -> (50, 50)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpae6bx_wb\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像尺寸调整: (100, 100) -> (50, 50)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp2xpcyzta\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 检测到倾斜角度: 0.00度
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmps822ngrk\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像旋转完成，角度: 45.00度
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpr34qnr4z\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmps58iim9n\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmps58iim9n\output.png
+2026-03-15 21:21:24 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmps58iim9n\output.jpg
+2026-03-15 21:21:24 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmps58iim9n\output.bmp
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - ERROR - 没有可保存的图像
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmp_ekavklq\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmp_ekavklq\output.png
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpm1eubz6h\test_image.png, 尺寸: (100, 100, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpwwlxfgqr\gray_image.png, 尺寸: (100, 100)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - ERROR - 没有可处理的图像
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpn7s4meyq\test.png, 尺寸: (200, 200, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmptij1zzsm\test.png, 尺寸: (200, 200, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像尺寸调整: (200, 200) -> (150, 150)
+2026-03-15 21:21:24 - MSOP - INFO - 图像保存成功: C:\Users\24138\AppData\Local\Temp\tmptij1zzsm\result.png
+2026-03-15 21:21:24 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpy_u2i_ud\test.png, 尺寸: (200, 200, 3)
+2026-03-15 21:21:24 - MSOP - INFO - 图像加载成功: C:\Users\24138\AppData\Local\Temp\tmpy_u2i_ud\new_test.png, 尺寸: (50, 50, 3)
+2026-03-15 21:30:05 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:05 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:05 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:05 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:05 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:05 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:05 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:05 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:05 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:05 - MSOP - ERROR - OCR引擎初始化失败: Tesseract not found
+2026-03-15 21:30:05 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:05 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:05 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:05 - MSOP - ERROR - OCR识别失败: 图像文件不存在: non_existent_file.png
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR识别完成: 2 个区域, 平均置信度: 87.50%, 耗时: 0.002s
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - ERROR - OCR识别失败: 'NoneType' object has no attribute 'copy'
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - ERROR - OCR识别失败: 无效的识别区域: (0, 0, 0, 0)
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 95.00%, 耗时: 0.001s
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 90.00%, 耗时: 0.000s
+2026-03-15 21:30:06 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 90.00%, 耗时: 0.000s
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR识别完成: 2 个区域, 平均置信度: 87.50%, 耗时: 0.001s
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 90.00%, 耗时: 0.000s
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - 设置识别语言: eng
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 90.00%, 耗时: 0.000s
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 90.00%, 耗时: 0.009s
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:06 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:06 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:06 - MSOP - ERROR - OCR识别失败: Tesseract error
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - ERROR - OCR引擎初始化失败: Tesseract not found
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - ERROR - OCR识别失败: 图像文件不存在: non_existent_file.png
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR识别完成: 2 个区域, 平均置信度: 87.50%, 耗时: 0.003s
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - ERROR - OCR识别失败: 'NoneType' object has no attribute 'copy'
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - ERROR - OCR识别失败: 无效的识别区域: (0, 0, 0, 0)
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 95.00%, 耗时: 0.007s
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 90.00%, 耗时: 0.000s
+2026-03-15 21:30:52 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 90.00%, 耗时: 0.000s
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR识别完成: 2 个区域, 平均置信度: 87.50%, 耗时: 0.004s
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 90.00%, 耗时: 0.000s
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - 设置识别语言: eng
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 90.00%, 耗时: 0.000s
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR识别完成: 1 个区域, 平均置信度: 90.00%, 耗时: 0.009s
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - Tesseract版本: 4.1.1
+2026-03-15 21:30:52 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 21:30:52 - MSOP - INFO - OCR引擎初始化完成
+2026-03-15 21:30:52 - MSOP - ERROR - OCR识别失败: Tesseract error
+2026-03-15 21:38:18 - MSOP - WARNING - 值转换失败: 45°, 规则: float, 错误: could not convert string to float: '45°'
+2026-03-15 21:38:18 - MSOP - WARNING - 值转换失败: 30.5˚, 规则: float, 错误: could not convert string to float: '30.5˚'
+2026-03-15 21:38:18 - MSOP - WARNING - 值转换失败: Φ25.5, 规则: float, 错误: could not convert string to float: 'Φ25.5'
+2026-03-15 21:38:18 - MSOP - WARNING - 值转换失败: φ10, 规则: float, 错误: could not convert string to float: 'φ10'
+2026-03-15 21:38:18 - MSOP - ERROR - 正则表达式编译失败: [invalid(, 错误: unterminated character set at position 0
+2026-03-15 21:38:18 - MSOP - WARNING - 值转换失败: 100mm, 规则: float, 错误: could not convert string to float: '100mm'
+2026-03-15 21:38:18 - MSOP - WARNING - 值转换失败: 50.5MM, 规则: float, 错误: could not convert string to float: '50.5MM'
+2026-03-15 21:38:18 - MSOP - WARNING - 值转换失败: Ra 3.2, 规则: float, 错误: could not convert string to float: 'Ra 3.2'
+2026-03-15 21:38:18 - MSOP - WARNING - 值转换失败: Ra1.6, 规则: float, 错误: could not convert string to float: 'Ra1.6'
+2026-03-15 21:38:18 - MSOP - ERROR - 位置解析失败: footer, 错误: '<' not supported between instances of 'NoneType' and 'int'
+2026-03-15 21:38:18 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:18 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:18 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:18 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:19 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:19 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:19 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:19 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:19 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:19 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:19 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:19 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:19 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:20 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:20 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:20 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:20 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:20 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:20 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:20 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:20 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:20 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:21 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:21 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:21 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:21 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:21 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:38:21 - MSOP - ERROR - 加载规则文件失败: config/parsing_rules.yaml, 错误: while parsing a block mapping
+  in "config\parsing_rules.yaml", line 240, column 5
+expected <block end>, but found '<scalar>'
+  in "config\parsing_rules.yaml", line 243, column 27
+2026-03-15 21:39:47 - MSOP - ERROR - 正则表达式编译失败: [invalid(, 错误: unterminated character set at position 0
+2026-03-15 21:41:24 - MSOP - ERROR - 正则表达式编译失败: [invalid(, 错误: unterminated character set at position 0
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 添加规则: test_rule
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 添加规则: rule1
+2026-03-15 21:41:25 - MSOP - INFO - 添加规则: rule2
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 添加规则: enabled
+2026-03-15 21:41:25 - MSOP - INFO - 添加规则: disabled
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 添加规则: get_me
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - ERROR - 加载规则文件失败: C:\Users\24138\AppData\Local\Temp\tmpttoi37dl\rules.txt, 错误: 不支持的文件格式: .txt
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - ERROR - 加载规则文件失败: nonexistent.yaml, 错误: 规则文件不存在: nonexistent.yaml
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 添加规则: to_remove
+2026-03-15 21:41:25 - MSOP - INFO - 删除规则: to_remove
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 添加规则: json_rule
+2026-03-15 21:41:25 - MSOP - INFO - 成功保存 1 条规则到 C:\Users\24138\AppData\Local\Temp\tmp39u5_gur\rules.json
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 1 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 添加规则: yaml_rule
+2026-03-15 21:41:25 - MSOP - INFO - 成功保存 1 条规则到 C:\Users\24138\AppData\Local\Temp\tmpla9sfgdn\rules.yaml
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 1 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 添加规则: custom
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 解析完成: 提取 1 个参数
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 解析完成: 提取 2 个参数
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - WARNING - 输入文本为空或类型不正确
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 解析完成: 提取 11 个参数
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - WARNING - 输入文本为空或类型不正确
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:25 - MSOP - WARNING - 规则不存在: nonexistent
+2026-03-15 21:41:26 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:26 - MSOP - INFO - 解析完成: 提取 1 个参数
+2026-03-15 21:41:26 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:26 - MSOP - INFO - 解析完成: 提取 3 个参数
+2026-03-15 21:41:26 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:26 - MSOP - INFO - 解析完成: 提取 20 个参数
+2026-03-15 21:41:26 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:41:26 - MSOP - INFO - 添加规则: persistent_rule
+2026-03-15 21:41:26 - MSOP - INFO - 成功保存 31 条规则到 C:\Users\24138\AppData\Local\Temp\tmpemf7_skr\test_rules.yaml
+2026-03-15 21:41:26 - MSOP - ERROR - 加载规则文件失败: C:\Users\24138\AppData\Local\Temp\tmpemf7_skr\test_rules.yaml, 错误: could not determine a constructor for the tag 'tag:yaml.org,2002:python/tuple'
+  in "C:\Users\24138\AppData\Local\Temp\tmpemf7_skr\test_rules.yaml", line 510, column 19
+2026-03-15 21:42:28 - MSOP - ERROR - 正则表达式编译失败: [invalid(, 错误: unterminated character set at position 0
+2026-03-15 21:42:28 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:28 - MSOP - INFO - 添加规则: test_rule
+2026-03-15 21:42:28 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:28 - MSOP - INFO - 添加规则: rule1
+2026-03-15 21:42:28 - MSOP - INFO - 添加规则: rule2
+2026-03-15 21:42:28 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:28 - MSOP - INFO - 添加规则: enabled
+2026-03-15 21:42:28 - MSOP - INFO - 添加规则: disabled
+2026-03-15 21:42:28 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:28 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:28 - MSOP - INFO - 添加规则: get_me
+2026-03-15 21:42:28 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:28 - MSOP - ERROR - 加载规则文件失败: C:\Users\24138\AppData\Local\Temp\tmp2kyh_u5g\rules.txt, 错误: 不支持的文件格式: .txt
+2026-03-15 21:42:28 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:28 - MSOP - ERROR - 加载规则文件失败: nonexistent.yaml, 错误: 规则文件不存在: nonexistent.yaml
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 添加规则: to_remove
+2026-03-15 21:42:29 - MSOP - INFO - 删除规则: to_remove
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 添加规则: json_rule
+2026-03-15 21:42:29 - MSOP - INFO - 成功保存 1 条规则到 C:\Users\24138\AppData\Local\Temp\tmp_heynur_\rules.json
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 1 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 添加规则: yaml_rule
+2026-03-15 21:42:29 - MSOP - INFO - 成功保存 1 条规则到 C:\Users\24138\AppData\Local\Temp\tmphpditwpg\rules.yaml
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 1 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 添加规则: custom
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 解析完成: 提取 1 个参数
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 解析完成: 提取 2 个参数
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - WARNING - 输入文本为空或类型不正确
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 解析完成: 提取 11 个参数
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - WARNING - 输入文本为空或类型不正确
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - WARNING - 规则不存在: nonexistent
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 解析完成: 提取 1 个参数
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 解析完成: 提取 3 个参数
+2026-03-15 21:42:29 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:29 - MSOP - INFO - 解析完成: 提取 20 个参数
+2026-03-15 21:42:30 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:42:30 - MSOP - INFO - 添加规则: persistent_rule
+2026-03-15 21:42:30 - MSOP - INFO - 成功保存 31 条规则到 C:\Users\24138\AppData\Local\Temp\tmp4i62m1fk\test_rules.yaml
+2026-03-15 21:42:30 - MSOP - INFO - 成功加载 31 条解析规则
+2026-03-15 21:43:09 - MSOP - ERROR - 正则表达式编译失败: [invalid(, 错误: unterminated character set at position 0
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - INFO - 添加规则: test_rule
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - INFO - 添加规则: rule1
+2026-03-15 21:43:09 - MSOP - INFO - 添加规则: rule2
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - INFO - 添加规则: enabled
+2026-03-15 21:43:09 - MSOP - INFO - 添加规则: disabled
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - INFO - 添加规则: get_me
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - ERROR - 加载规则文件失败: C:\Users\24138\AppData\Local\Temp\tmpuw072bj1\rules.txt, 错误: 不支持的文件格式: .txt
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - ERROR - 加载规则文件失败: nonexistent.yaml, 错误: 规则文件不存在: nonexistent.yaml
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - INFO - 添加规则: to_remove
+2026-03-15 21:43:09 - MSOP - INFO - 删除规则: to_remove
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - INFO - 添加规则: json_rule
+2026-03-15 21:43:09 - MSOP - INFO - 成功保存 1 条规则到 C:\Users\24138\AppData\Local\Temp\tmpn250idhv\rules.json
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:09 - MSOP - INFO - 成功加载 1 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 添加规则: yaml_rule
+2026-03-15 21:43:10 - MSOP - INFO - 成功保存 1 条规则到 C:\Users\24138\AppData\Local\Temp\tmpqvcih88j\rules.yaml
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 1 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 添加规则: custom
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 解析完成: 提取 1 个参数
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 解析完成: 提取 2 个参数
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - WARNING - 输入文本为空或类型不正确
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 解析完成: 提取 11 个参数
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - WARNING - 输入文本为空或类型不正确
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - WARNING - 规则不存在: nonexistent
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 解析完成: 提取 1 个参数
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 解析完成: 提取 3 个参数
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 解析完成: 提取 20 个参数
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:43:10 - MSOP - INFO - 添加规则: persistent_rule
+2026-03-15 21:43:10 - MSOP - INFO - 成功保存 31 条规则到 C:\Users\24138\AppData\Local\Temp\tmpoabsf85c\test_rules.yaml
+2026-03-15 21:43:10 - MSOP - INFO - 成功加载 31 条解析规则
+2026-03-15 21:44:03 - MSOP - ERROR - 正则表达式编译失败: [invalid(, 错误: unterminated character set at position 0
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 添加规则: test_rule
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 添加规则: rule1
+2026-03-15 21:44:03 - MSOP - INFO - 添加规则: rule2
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 添加规则: enabled
+2026-03-15 21:44:03 - MSOP - INFO - 添加规则: disabled
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 添加规则: get_me
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - ERROR - 加载规则文件失败: C:\Users\24138\AppData\Local\Temp\tmp4ynhscoy\rules.txt, 错误: 不支持的文件格式: .txt
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - ERROR - 加载规则文件失败: nonexistent.yaml, 错误: 规则文件不存在: nonexistent.yaml
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 添加规则: to_remove
+2026-03-15 21:44:03 - MSOP - INFO - 删除规则: to_remove
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 添加规则: json_rule
+2026-03-15 21:44:03 - MSOP - INFO - 成功保存 1 条规则到 C:\Users\24138\AppData\Local\Temp\tmptfn8toj5\rules.json
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 1 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 添加规则: yaml_rule
+2026-03-15 21:44:03 - MSOP - INFO - 成功保存 1 条规则到 C:\Users\24138\AppData\Local\Temp\tmpd7z6begd\rules.yaml
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 1 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 添加规则: custom
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 解析完成: 提取 1 个参数
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 解析完成: 提取 2 个参数
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - WARNING - 输入文本为空或类型不正确
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - INFO - 解析完成: 提取 11 个参数
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:03 - MSOP - WARNING - 输入文本为空或类型不正确
+2026-03-15 21:44:03 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:04 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:04 - MSOP - WARNING - 规则不存在: nonexistent
+2026-03-15 21:44:04 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:04 - MSOP - INFO - 解析完成: 提取 1 个参数
+2026-03-15 21:44:04 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:04 - MSOP - INFO - 解析完成: 提取 3 个参数
+2026-03-15 21:44:04 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:04 - MSOP - INFO - 解析完成: 提取 20 个参数
+2026-03-15 21:44:04 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 21:44:04 - MSOP - INFO - 添加规则: persistent_rule
+2026-03-15 21:44:04 - MSOP - INFO - 成功保存 31 条规则到 C:\Users\24138\AppData\Local\Temp\tmpt1y4t67r\test_rules.yaml
+2026-03-15 21:44:04 - MSOP - INFO - 成功加载 31 条解析规则
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: templates/test.docx
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - ERROR - 加载模板失败: Package not found at 'C:\Users\24138\AppData\Local\Temp\tmpakmyy2ra\invalid.docx'
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - ERROR - 模板文件不存在: nonexistent.docx
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmp4xjfnmww\test_template.docx
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: C:\Users\24138\AppData\Local\Temp\tmpjpagg5a8\test_template.docx
+2026-03-15 21:50:39 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmpjpagg5a8\test_template.docx
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - ERROR - 文档未加载，请先调用load_template()或create_blank_document()
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - WARNING - 操作步骤列表为空，跳过表格生成
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - WARNING - 参数列表为空，跳过表格生成
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - 添加注意事项列表，共 3 项
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - WARNING - 注意事项列表为空，跳过生成
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpy62s25on\nested\dir\output.docx
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmp8pd157xe\output.docx
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - ERROR - 文档未加载，无法保存
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - 开始生成MSOP文档: 轴承座加工工艺规程
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: C:\Users\24138\AppData\Local\Temp\tmpp2khrk4e\template.docx
+2026-03-15 21:50:39 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmpp2khrk4e\template.docx
+2026-03-15 21:50:39 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:50:39 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpp2khrk4e\output.docx
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - 开始生成MSOP文档: 测试文档
+2026-03-15 21:50:39 - MSOP - INFO - MSOP文档生成完成
+2026-03-15 21:50:39 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpti47bd6c\output.docx
+2026-03-15 21:50:39 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:50:39 - MSOP - INFO - 创建空白文档
+2026-03-15 21:50:39 - MSOP - INFO - 开始生成MSOP文档: 空白文档测试
+2026-03-15 21:50:40 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: C:\Users\24138\AppData\Local\Temp\tmpo9ehdfde\template.docx
+2026-03-15 21:50:40 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmpo9ehdfde\template.docx
+2026-03-15 21:50:40 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: templates/test.docx
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - ERROR - 加载模板失败: Package not found at 'C:\Users\24138\AppData\Local\Temp\tmp_kejef6m\invalid.docx'
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - ERROR - 模板文件不存在: nonexistent.docx
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmpmir7k4rk\test_template.docx
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: C:\Users\24138\AppData\Local\Temp\tmpt1ze_ora\test_template.docx
+2026-03-15 21:51:41 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmpt1ze_ora\test_template.docx
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:41 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:41 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:41 - MSOP - ERROR - 文档未加载，请先调用load_template()或create_blank_document()
+2026-03-15 21:51:41 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - 添加操作步骤表格，共 2 行数据
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - WARNING - 操作步骤列表为空，跳过表格生成
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - 添加参数表格，共 2 行数据
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - WARNING - 参数列表为空，跳过表格生成
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - 添加注意事项列表，共 3 项
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - WARNING - 注意事项列表为空，跳过生成
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpt52gi5r4\nested\dir\output.docx
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpu9lj038c\output.docx
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - ERROR - 文档未加载，无法保存
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - 开始生成MSOP文档: 轴承座加工工艺规程
+2026-03-15 21:51:42 - MSOP - INFO - 添加参数表格，共 3 行数据
+2026-03-15 21:51:42 - MSOP - INFO - 添加操作步骤表格，共 3 行数据
+2026-03-15 21:51:42 - MSOP - INFO - 添加注意事项列表，共 3 项
+2026-03-15 21:51:42 - MSOP - INFO - MSOP文档生成完成
+2026-03-15 21:51:42 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmp07mmy823\msop_output.docx
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: C:\Users\24138\AppData\Local\Temp\tmpmhrxsy4j\template.docx
+2026-03-15 21:51:42 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmpmhrxsy4j\template.docx
+2026-03-15 21:51:42 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:51:42 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpmhrxsy4j\output.docx
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - 开始生成MSOP文档: 测试文档
+2026-03-15 21:51:42 - MSOP - INFO - MSOP文档生成完成
+2026-03-15 21:51:42 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmp5h_60knh\output.docx
+2026-03-15 21:51:42 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:51:42 - MSOP - INFO - 创建空白文档
+2026-03-15 21:51:42 - MSOP - INFO - 开始生成MSOP文档: 空白文档测试
+2026-03-15 21:51:42 - MSOP - INFO - 添加参数表格，共 2 行数据
+2026-03-15 21:51:42 - MSOP - INFO - 添加操作步骤表格，共 2 行数据
+2026-03-15 21:51:42 - MSOP - INFO - 添加注意事项列表，共 2 项
+2026-03-15 21:51:42 - MSOP - INFO - MSOP文档生成完成
+2026-03-15 21:51:42 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpuqqd3yyp\blank_workflow.docx
+2026-03-15 21:51:43 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: C:\Users\24138\AppData\Local\Temp\tmpy1e6h7u9\template.docx
+2026-03-15 21:51:43 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmpy1e6h7u9\template.docx
+2026-03-15 21:51:43 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:51:43 - MSOP - INFO - 添加参数表格，共 1 行数据
+2026-03-15 21:51:43 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpy1e6h7u9\final.docx
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: templates/test.docx
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - ERROR - 加载模板失败: Package not found at 'C:\Users\24138\AppData\Local\Temp\tmpf17g_6h1\invalid.docx'
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - ERROR - 模板文件不存在: nonexistent.docx
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmpb3utsbu3\test_template.docx
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: C:\Users\24138\AppData\Local\Temp\tmpgxbvx1c9\test_template.docx
+2026-03-15 21:52:14 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmpgxbvx1c9\test_template.docx
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - ERROR - 文档未加载，请先调用load_template()或create_blank_document()
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - 添加操作步骤表格，共 2 行数据
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - WARNING - 操作步骤列表为空，跳过表格生成
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - 添加参数表格，共 2 行数据
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - WARNING - 参数列表为空，跳过表格生成
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - 添加注意事项列表，共 3 项
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - WARNING - 注意事项列表为空，跳过生成
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpllbuixr7\nested\dir\output.docx
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpvqmdfcc0\output.docx
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - ERROR - 文档未加载，无法保存
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:14 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:14 - MSOP - INFO - 开始生成MSOP文档: 轴承座加工工艺规程
+2026-03-15 21:52:14 - MSOP - INFO - 添加参数表格，共 3 行数据
+2026-03-15 21:52:14 - MSOP - INFO - 添加操作步骤表格，共 3 行数据
+2026-03-15 21:52:15 - MSOP - INFO - 添加注意事项列表，共 3 项
+2026-03-15 21:52:15 - MSOP - INFO - MSOP文档生成完成
+2026-03-15 21:52:15 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmp7epzbcbl\msop_output.docx
+2026-03-15 21:52:15 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: C:\Users\24138\AppData\Local\Temp\tmpkvcm04bn\template.docx
+2026-03-15 21:52:15 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmpkvcm04bn\template.docx
+2026-03-15 21:52:15 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:52:15 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpkvcm04bn\output.docx
+2026-03-15 21:52:15 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:15 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:15 - MSOP - INFO - 开始生成MSOP文档: 测试文档
+2026-03-15 21:52:15 - MSOP - INFO - MSOP文档生成完成
+2026-03-15 21:52:15 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmp1ex4nr_5\output.docx
+2026-03-15 21:52:15 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: None
+2026-03-15 21:52:15 - MSOP - INFO - 创建空白文档
+2026-03-15 21:52:15 - MSOP - INFO - 开始生成MSOP文档: 空白文档测试
+2026-03-15 21:52:15 - MSOP - INFO - 添加参数表格，共 2 行数据
+2026-03-15 21:52:15 - MSOP - INFO - 添加操作步骤表格，共 2 行数据
+2026-03-15 21:52:15 - MSOP - INFO - 添加注意事项列表，共 2 项
+2026-03-15 21:52:15 - MSOP - INFO - MSOP文档生成完成
+2026-03-15 21:52:15 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmpacukpzt_\blank_workflow.docx
+2026-03-15 21:52:15 - MSOP - INFO - MSOPGenerator初始化完成，模板路径: C:\Users\24138\AppData\Local\Temp\tmp2zgl8xg5\template.docx
+2026-03-15 21:52:15 - MSOP - INFO - 成功加载模板: C:\Users\24138\AppData\Local\Temp\tmp2zgl8xg5\template.docx
+2026-03-15 21:52:15 - MSOP - INFO - 占位符替换完成
+2026-03-15 21:52:15 - MSOP - INFO - 添加参数表格，共 1 行数据
+2026-03-15 21:52:15 - MSOP - INFO - 文档已保存: C:\Users\24138\AppData\Local\Temp\tmp2zgl8xg5\final.docx
+2026-03-15 22:07:47 - MSOP - INFO - 应用启动中...
+2026-03-15 22:07:47 - MSOP - INFO - 应用名称: 图纸参数提取与MSOP自动生成系统
+2026-03-15 22:07:47 - MSOP - INFO - 版本: 1.0.0
+2026-03-15 22:07:47 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:07:47 - MSOP - ERROR - OCR引擎初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:07:47 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 22:07:47 - MSOP - INFO - 参数解析器初始化成功
+2026-03-15 22:07:47 - MSOP - INFO - 应用启动完成，监听地址: 0.0.0.0:5000
+2026-03-15 22:56:10 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:10 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:10 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:10 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:10 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:10 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:10 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:10 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:10 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:11 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:11 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:11 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:11 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:11 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:11 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:11 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:11 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:11 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:11 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:11 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:11 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:11 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:11 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:11 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:12 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:12 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:12 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:12 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:12 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:12 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:12 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:12 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:12 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:12 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:12 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:12 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:13 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:13 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:13 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:13 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:13 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:13 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:13 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:13 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:13 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:13 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:13 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:13 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:14 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:14 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:14 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:14 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:14 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:14 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:14 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:14 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:14 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:14 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:14 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:14 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:15 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:15 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:15 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:15 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:15 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:15 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:15 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:15 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:15 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:15 - MSOP - INFO - 图像处理器初始化完成
+2026-03-15 22:56:15 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 22:56:15 - MSOP - ERROR - 组件初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 23:33:30 - MSOP - INFO - 应用启动中...
+2026-03-15 23:33:30 - MSOP - INFO - 应用名称: 图纸参数提取与MSOP自动生成系统
+2026-03-15 23:33:30 - MSOP - INFO - 版本: 1.0.0
+2026-03-15 23:33:30 - MSOP - ERROR - OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 23:33:30 - MSOP - ERROR - OCR引擎初始化失败: OCR引擎初始化失败: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-03-15 23:33:30 - MSOP - INFO - 成功加载 30 条解析规则
+2026-03-15 23:33:30 - MSOP - INFO - 参数解析器初始化成功
+2026-03-15 23:33:30 - MSOP - INFO - 应用启动完成，监听地址: 0.0.0.0:5000
+2026-03-15 23:36:58 - MSOP - INFO - 文件上传成功: drawio_6.png -> 20260315_233658_ba6225ce.png

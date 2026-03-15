@@ -1,0 +1,92 @@
+# 图纸参数提取与MSOP自动生成系统配置文件
+
+# 应用程序配置
+app:
+  name: "图纸参数提取与MSOP自动生成系统"
+  version: "1.0.0"
+  debug: false
+  secret_key: "your-secret-key-here"
+
+# Tesseract OCR配置
+tesseract:
+  # Windows系统下Tesseract安装路径
+  # 请根据实际安装路径修改
+  path: "C:\\Program Files\\Tesseract-OCR\\tesseract.exe"
+  # OCR语言设置，chi_sim为简体中文，eng为英文
+  lang: "chi_sim+eng"
+  # OCR识别配置
+  config: "--psm 6"
+
+# 文件上传配置
+upload:
+  # 上传文件夹路径
+  folder: "uploads"
+  # 最大文件大小 (16MB)
+  max_size: 16777216
+  # 支持的图像格式
+  allowed_extensions:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".bmp"
+    - ".tiff"
+    - ".tif"
+    - ".pdf"
+
+# 输出配置
+output:
+  # 输出文件夹路径
+  folder: "outputs"
+  # 默认输出格式
+  default_format: "docx"
+  # 临时文件保留时间 (小时)
+  temp_file_ttl: 24
+
+# 图像处理配置
+image:
+  # 预处理图像最大宽度
+  max_width: 2048
+  # 预处理图像最大高度
+  max_height: 2048
+  # 图像质量
+  quality: 95
+  # 是否启用图像增强
+  enhancement: true
+
+# 日志配置
+logging:
+  # 日志级别: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: "INFO"
+  # 日志文件路径
+  file: "logs/app.log"
+  # 日志文件最大大小 (MB)
+  max_size: 10
+  # 日志文件备份数量
+  backup_count: 5
+  # 是否输出到控制台
+  console: true
+  # 日志格式
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# 数据库配置 (可选)
+database:
+  # 数据库类型: sqlite, mysql, postgresql
+  type: "sqlite"
+  # SQLite数据库文件路径
+  path: "data/msop.db"
+
+# 模板配置
+template:
+  # 模板文件夹路径
+  folder: "templates"
+  # 默认MSOP模板
+  default_template: "msop_template.docx"
+
+# API配置
+api:
+  # API版本
+  version: "v1"
+  # 请求超时时间 (秒)
+  timeout: 30
+  # 每分钟最大请求数
+  rate_limit: 60

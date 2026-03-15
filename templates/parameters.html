@@ -1,0 +1,212 @@
+{% extends "base.html" %}
+
+{% block title %}参数编辑 - MSOP生成系统{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- 页面标题 -->
+    <div class="page-header">
+        <h1><i class="fas fa-edit"></i> 参数编辑</h1>
+        <p class="subtitle">查看和编辑提取的参数，完善MSOP文档信息</p>
+    </div>
+
+    <!-- 数据来源选择 -->
+    <div class="source-section" id="source-section">
+        <h3><i class="fas fa-database"></i> 选择数据来源</h3>
+        <div class="source-options">
+            <div class="source-card" id="from-upload">
+                <i class="fas fa-upload"></i>
+                <h4>从上传文件</h4>
+                <p>使用最近上传的图纸文件</p>
+            </div>
+            <div class="source-card" id="from-scratch">
+                <i class="fas fa-file-alt"></i>
+                <h4>新建参数</h4>
+                <p>手动创建新的参数列表</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 文件选择列表 -->
+    <div class="file-select-section hidden" id="file-select-section">
+        <h3><i class="fas fa-folder-open"></i> 选择文件</h3>
+        <div class="file-select-list" id="file-select-list">
+            <!-- 文件列表将通过JS动态加载 -->
+        </div>
+        <div class="file-select-actions">
+            <button class="btn btn-secondary" id="back-to-source">
+                <i class="fas fa-arrow-left"></i> 返回
+            </button>
+        </div>
+    </div>
+
+    <!-- 参数编辑表单 -->
+    <div class="parameters-form-section hidden" id="parameters-form-section">
+        <!-- 基本信息 -->
+        <div class="form-section">
+            <h3><i class="fas fa-info-circle"></i> 基本信息</h3>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="part-number">零件编号 <span class="required">*</span></label>
+                    <input type="text" id="part-number" class="form-control" placeholder="请输入零件编号">
+                </div>
+                <div class="form-group">
+                    <label for="part-name">零件名称 <span class="required">*</span></label>
+                    <input type="text" id="part-name" class="form-control" placeholder="请输入零件名称">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="version">版本号</label>
+                    <input type="text" id="version" class="form-control" value="1.0" placeholder="请输入版本号">
+                </div>
+                <div class="form-group">
+                    <label for="author">编制人</label>
+                    <input type="text" id="author" class="form-control" placeholder="请输入编制人">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="date">日期</label>
+                    <input type="date" id="date" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label for="title">文档标题</label>
+                    <input type="text" id="title" class="form-control" value="制造标准操作程序" placeholder="请输入文档标题">
+                </div>
+            </div>
+        </div>
+
+        <!-- 材料信息 -->
+        <div class="form-section">
+            <h3><i class="fas fa-cube"></i> 材料信息</h3>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="material">材料</label>
+                    <input type="text" id="material" class="form-control" placeholder="如：45#钢、6061-T6">
+                </div>
+                <div class="form-group">
+                    <label for="surface-finish">表面粗糙度</label>
+                    <input type="text" id="surface-finish" class="form-control" placeholder="如：Ra 3.2">
+                </div>
+            </div>
+        </div>
+
+        <!-- 尺寸参数 -->
+        <div class="form-section">
+            <div class="section-header">
+                <h3><i class="fas fa-ruler-combined"></i> 尺寸参数</h3>
+                <button class="btn btn-sm btn-secondary" id="add-dimension-btn">
+                    <i class="fas fa-plus"></i> 添加尺寸
+                </button>
+            </div>
+            <div class="dimensions-list" id="dimensions-list">
+                <!-- 尺寸项将通过JS动态添加 -->
+                <div class="empty-dimensions">
+                    <p>暂无尺寸参数，点击上方按钮添加</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 公差参数 -->
+        <div class="form-section">
+            <div class="section-header">
+                <h3><i class="fas fa-crosshairs"></i> 公差要求</h3>
+                <button class="btn btn-sm btn-secondary" id="add-tolerance-btn">
+                    <i class="fas fa-plus"></i> 添加公差
+                </button>
+            </div>
+            <div class="tolerances-list" id="tolerances-list">
+                <!-- 公差项将通过JS动态添加 -->
+                <div class="empty-tolerances">
+                    <p>暂无公差要求，点击上方按钮添加</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 其他参数 -->
+        <div class="form-section">
+            <div class="section-header">
+                <h3><i class="fas fa-ellipsis-h"></i> 其他参数</h3>
+                <button class="btn btn-sm btn-secondary" id="add-other-param-btn">
+                    <i class="fas fa-plus"></i> 添加参数
+                </button>
+            </div>
+            <div class="other-params-list" id="other-params-list">
+                <!-- 其他参数项将通过JS动态添加 -->
+            </div>
+        </div>
+
+        <!-- 操作步骤 -->
+        <div class="form-section">
+            <div class="section-header">
+                <h3><i class="fas fa-tasks"></i> 操作步骤</h3>
+                <button class="btn btn-sm btn-secondary" id="add-step-btn">
+                    <i class="fas fa-plus"></i> 添加步骤
+                </button>
+            </div>
+            <div class="steps-list" id="steps-list">
+                <!-- 步骤项将通过JS动态添加 -->
+                <div class="empty-steps">
+                    <p>暂无操作步骤，点击上方按钮添加</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 注意事项 -->
+        <div class="form-section">
+            <div class="section-header">
+                <h3><i class="fas fa-exclamation-triangle"></i> 注意事项</h3>
+                <button class="btn btn-sm btn-secondary" id="add-precaution-btn">
+                    <i class="fas fa-plus"></i> 添加注意事项
+                </button>
+            </div>
+            <div class="precautions-list" id="precautions-list">
+                <!-- 注意事项项将通过JS动态添加 -->
+            </div>
+        </div>
+
+        <!-- 操作按钮 -->
+        <div class="form-actions">
+            <button class="btn btn-secondary" id="reset-params-btn">
+                <i class="fas fa-undo"></i> 重置
+            </button>
+            <button class="btn btn-info" id="save-draft-btn">
+                <i class="fas fa-save"></i> 保存草稿
+            </button>
+            <button class="btn btn-primary" id="generate-msop-btn">
+                <i class="fas fa-file-word"></i> 生成MSOP文档
+            </button>
+        </div>
+    </div>
+
+    <!-- 原始OCR文本显示 -->
+    <div class="ocr-text-section hidden" id="ocr-text-section">
+        <h3><i class="fas fa-file-alt"></i> 原始识别文本</h3>
+        <div class="ocr-text-content">
+            <pre id="ocr-text-display"></pre>
+        </div>
+    </div>
+</div>
+
+<!-- 确认对话框 -->
+<div class="modal hidden" id="confirm-modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>确认操作</h3>
+            <button class="modal-close" id="modal-close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <p id="confirm-message">确定要执行此操作吗？</p>
+        </div>
+        <div class="modal-footer">
+            <button class="btn btn-secondary" id="confirm-cancel">取消</button>
+            <button class="btn btn-primary" id="confirm-ok">确定</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/parameters.js') }}"></script>
+{% endblock %}

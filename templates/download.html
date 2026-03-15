@@ -1,0 +1,330 @@
+{% extends "base.html" %}
+
+{% block title %}文档下载 - MSOP生成系统{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- 页面标题 -->
+    <div class="page-header">
+        <h1><i class="fas fa-download"></i> MSOP文档下载</h1>
+        <p class="subtitle">预览和下载生成的MSOP文档</p>
+    </div>
+
+    <!-- 成功提示 -->
+    <div class="success-section hidden" id="success-section">
+        <div class="success-card">
+            <i class="fas fa-check-circle"></i>
+            <h3>MSOP文档生成成功！</h3>
+            <p>您的制造标准操作程序文档已生成完毕</p>
+        </div>
+    </div>
+
+    <!-- 文档信息卡片 -->
+    <div class="document-info-section hidden" id="document-info-section">
+        <div class="info-card">
+            <h3><i class="fas fa-file-word"></i> 文档信息</h3>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="info-label">文档名称：</span>
+                    <span class="info-value" id="doc-filename">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">零件编号：</span>
+                    <span class="info-value" id="doc-part-number">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">零件名称：</span>
+                    <span class="info-value" id="doc-part-name">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">版本号：</span>
+                    <span class="info-value" id="doc-version">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">生成时间：</span>
+                    <span class="info-value" id="doc-created">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">文件大小：</span>
+                    <span class="info-value" id="doc-size">-</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 文档预览 -->
+    <div class="preview-section hidden" id="preview-section">
+        <h3><i class="fas fa-eye"></i> 文档预览</h3>
+        <div class="preview-card">
+            <div class="preview-header">
+                <h4 id="preview-title">制造标准操作程序</h4>
+                <p class="preview-subtitle" id="preview-subtitle">-</p>
+            </div>
+            <div class="preview-content" id="preview-content">
+                <!-- 预览内容将通过JS动态生成 -->
+            </div>
+            <div class="preview-footer">
+                <p>以上为文档内容预览，实际文档格式可能有所不同</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 下载操作 -->
+    <div class="download-actions-section hidden" id="download-actions-section">
+        <div class="action-cards">
+            <div class="action-card primary">
+                <i class="fas fa-download"></i>
+                <h4>立即下载</h4>
+                <p>下载生成的MSOP文档</p>
+                <a href="#" class="btn btn-primary btn-lg" id="download-btn">
+                    <i class="fas fa-download"></i> 下载文档
+                </a>
+            </div>
+            <div class="action-card">
+                <i class="fas fa-edit"></i>
+                <h4>继续编辑</h4>
+                <p>返回参数编辑页面修改</p>
+                <a href="/parameters" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> 返回编辑
+                </a>
+            </div>
+            <div class="action-card">
+                <i class="fas fa-plus-circle"></i>
+                <h4>新建文档</h4>
+                <p>开始创建新的MSOP文档</p>
+                <a href="/" class="btn btn-secondary">
+                    <i class="fas fa-plus"></i> 新建文档
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 历史文档列表 -->
+    <div class="history-section">
+        <h3><i class="fas fa-history"></i> 历史文档</h3>
+        <div class="history-list" id="history-list">
+            <div class="empty-state">
+                <i class="fas fa-folder-open"></i>
+                <p>暂无生成的文档</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 帮助信息 -->
+    <div class="help-section">
+        <h3><i class="fas fa-question-circle"></i> 使用帮助</h3>
+        <div class="help-cards">
+            <div class="help-card">
+                <i class="fas fa-file-word"></i>
+                <h4>文档格式</h4>
+                <p>生成的MSOP文档为Word格式(.docx)，可使用Microsoft Word或WPS打开编辑</p>
+            </div>
+            <div class="help-card">
+                <i class="fas fa-shield-alt"></i>
+                <h4>文档安全</h4>
+                <p>文档仅在服务器临时存储24小时，请及时下载保存到本地</p>
+            </div>
+            <div class="help-card">
+                <i class="fas fa-sync-alt"></i>
+                <h4>重新生成</h4>
+                <p>如需修改文档内容，请返回参数编辑页面进行调整后重新生成</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 无文档状态 -->
+<div class="no-document-section" id="no-document-section">
+    <div class="container">
+        <div class="empty-state large">
+            <i class="fas fa-file-alt"></i>
+            <h3>暂无生成的文档</h3>
+            <p>您还没有生成任何MSOP文档，请先上传图纸并提取参数</p>
+            <div class="empty-actions">
+                <a href="/" class="btn btn-primary">
+                    <i class="fas fa-upload"></i> 上传图纸
+                </a>
+                <a href="/parameters" class="btn btn-secondary">
+                    <i class="fas fa-edit"></i> 手动创建
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// 下载页面特定的JavaScript代码
+document.addEventListener('DOMContentLoaded', function() {
+    // 检查是否有生成的文档
+    const lastGenerated = sessionStorage.getItem('lastGeneratedMSOP');
+    
+    if (lastGenerated) {
+        // 显示文档信息
+        const docInfo = JSON.parse(lastGenerated);
+        showDocumentInfo(docInfo);
+    } else {
+        // 检查URL参数
+        const urlParams = new URLSearchParams(window.location.search);
+        const filename = urlParams.get('file');
+        
+        if (filename) {
+            showDocumentInfo({
+                filename: filename,
+                partNumber: urlParams.get('partNumber') || '-',
+                partName: urlParams.get('partName') || '-',
+                version: urlParams.get('version') || '1.0'
+            });
+        } else {
+            // 显示无文档状态
+            document.getElementById('no-document-section').style.display = 'block';
+        }
+    }
+    
+    // 加载历史文档列表
+    loadHistoryList();
+});
+
+function showDocumentInfo(docInfo) {
+    // 隐藏无文档状态
+    document.getElementById('no-document-section').style.display = 'none';
+    
+    // 显示成功提示
+    document.getElementById('success-section').classList.remove('hidden');
+    
+    // 显示文档信息
+    document.getElementById('document-info-section').classList.remove('hidden');
+    document.getElementById('doc-filename').textContent = docInfo.filename || '-';
+    document.getElementById('doc-part-number').textContent = docInfo.partNumber || '-';
+    document.getElementById('doc-part-name').textContent = docInfo.partName || '-';
+    document.getElementById('doc-version').textContent = docInfo.version || '1.0';
+    document.getElementById('doc-created').textContent = new Date().toLocaleString();
+    document.getElementById('doc-size').textContent = '计算中...';
+    
+    // 显示预览
+    document.getElementById('preview-section').classList.remove('hidden');
+    document.getElementById('preview-subtitle').textContent = 
+        `${docInfo.partNumber || ''} - ${docInfo.partName || ''}`;
+    
+    // 生成预览内容
+    generatePreviewContent(docInfo);
+    
+    // 显示下载操作
+    document.getElementById('download-actions-section').classList.remove('hidden');
+    
+    // 设置下载按钮
+    const downloadBtn = document.getElementById('download-btn');
+    downloadBtn.href = `/api/download/${docInfo.filename}`;
+    
+    // 获取文件大小
+    fetch(`/api/files?type=output`)
+        .then(response => response.json())
+        .then(data => {
+            if (data.success) {
+                const file = data.data.find(f => f.filename === docInfo.filename);
+                if (file) {
+                    document.getElementById('doc-size').textContent = formatFileSize(file.size);
+                }
+            }
+        });
+}
+
+function generatePreviewContent(docInfo) {
+    const previewContent = document.getElementById('preview-content');
+    
+    // 从sessionStorage获取参数数据
+    const paramsData = sessionStorage.getItem('currentParameters');
+    let params = {};
+    if (paramsData) {
+        params = JSON.parse(paramsData);
+    }
+    
+    let html = `
+        <div class="preview-section-content">
+            <h5>1. 产品信息</h5>
+            <table class="preview-table">
+                <tr><td>零件编号</td><td>${params.part_number || docInfo.partNumber || '-'}</td></tr>
+                <tr><td>零件名称</td><td>${params.part_name || docInfo.partName || '-'}</td></tr>
+                <tr><td>版本</td><td>${params.version || docInfo.version || '1.0'}</td></tr>
+                <tr><td>编制日期</td><td>${params.date || new Date().toLocaleDateString()}</td></tr>
+            </table>
+        </div>
+    `;
+    
+    // 添加参数表格预览
+    if (params.dimensions && Object.keys(params.dimensions).length > 0) {
+        html += `
+            <div class="preview-section-content">
+                <h5>2. 尺寸参数</h5>
+                <table class="preview-table">
+                    <thead>
+                        <tr><th>参数名称</th><th>参数值</th></tr>
+                    </thead>
+                    <tbody>
+        `;
+        for (const [key, value] of Object.entries(params.dimensions)) {
+            html += `<tr><td>${key}</td><td>${value}</td></tr>`;
+        }
+        html += '</tbody></table></div>';
+    }
+    
+    // 添加材料信息
+    if (params.material) {
+        html += `
+            <div class="preview-section-content">
+                <h5>3. 材料与表面处理</h5>
+                <table class="preview-table">
+                    <tr><td>材料</td><td>${params.material}</td></tr>
+                    ${params.surface_finish ? `<tr><td>表面粗糙度</td><td>${params.surface_finish}</td></tr>` : ''}
+                </table>
+            </div>
+        `;
+    }
+    
+    previewContent.innerHTML = html;
+}
+
+function loadHistoryList() {
+    fetch('/api/files?type=output')
+        .then(response => response.json())
+        .then(data => {
+            const historyList = document.getElementById('history-list');
+            
+            if (data.success && data.data.length > 0) {
+                let html = '';
+                data.data.forEach(file => {
+                    html += `
+                        <div class="history-item">
+                            <div class="history-icon">
+                                <i class="fas fa-file-word"></i>
+                            </div>
+                            <div class="history-info">
+                                <h4>${file.filename}</h4>
+                                <p>${formatFileSize(file.size)} · ${new Date(file.modified_at).toLocaleString()}</p>
+                            </div>
+                            <div class="history-actions">
+                                <a href="/api/download/${file.filename}" class="btn btn-sm btn-primary">
+                                    <i class="fas fa-download"></i> 下载
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                });
+                historyList.innerHTML = html;
+            }
+        })
+        .catch(error => {
+            console.error('加载历史文档失败:', error);
+        });
+}
+
+function formatFileSize(bytes) {
+    if (bytes === 0) return '0 B';
+    const k = 1024;
+    const sizes = ['B', 'KB', 'MB', 'GB'];
+    const i = Math.floor(Math.log(bytes) / Math.log(k));
+    return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+}
+</script>
+{% endblock %}
